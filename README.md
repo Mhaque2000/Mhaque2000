@@ -1,52 +1,50 @@
-# Hi, I'm Mahamood Ul Haque 👋
+# Mhaque2000 — QA Automation Engineer
 
-### QA Automation Engineer | Playwright | Selenium | API Testing
+Quality Assurance engineer with **3+ years of enterprise QA experience**, based in **Kolkata, India**, focused on building reliable, maintainable test automation in **Python**.
 
-QA Automation Engineer with 3+ years of experience in Software Quality Engineering across E-commerce, Warehouse Management Systems, and Wealth Management domains.
+- **Current focus:** API & reliability automation (`PyTestForge`) and end-to-end UI testing with **Playwright + Python**
+- **Target roles:** QA Automation / API Automation Engineer (Kolkata hybrid & remote)
+- **GitHub:** [github.com/Mhaque2000](https://github.com/Mhaque2000)
 
-I focus on building reliable test automation solutions, validating business-critical workflows, and improving software quality through effective automation and testing practices.
+---
 
-### 🛠️ Technical Skills
+## Tech Stack
 
-**Automation & Testing**
-- Playwright (JavaScript)
-- Selenium WebDriver (Java)
-- TestNG, Maven, Page Object Model
-- Functional, Regression and Integration Testing
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-Testing-4B5563?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/SQL_%2F_PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-**API Testing**
-- Postman
-- REST Assured
-- REST API Validation
+| Area | Tools & Concepts |
+| :--- | :--- |
+| **API & Reliability** | Pytest, REST API validation, schema & contract checks, retries/edge-case testing |
+| **Web UI Automation** | Playwright for Python (`pytest-playwright`), Page Object Model, fixtures, trace debugging |
+| **Data & CI/CD** | SQL verification, Postman, Git workflows, GitHub Actions, HTML/Pages reporting |
+| **QA Core** | Regression strategy, defect triage, test design, Agile sprint testing |
 
-**Programming & Database**
-- JavaScript
-- Java
-- Python
-- SQL
+---
 
-**Tools & CI/CD**
-- Git & GitHub
-- Jenkins
-- Jira
+## Featured Project
 
-### 💼 Professional Experience
+### [PyTestForge](https://github.com/Mhaque2000/PyTestForge)
+**Python API & Reliability Testing Framework**
 
-- **Infosys** — Quality Engineer / QA Automation Engineer
-- **LTIMindtree** — Quality Engineer
-- **LTIMindtree** — Trainee
+- Built with Python and Pytest for structured API validation and reliability-focused test runs
+- Configured with GitHub Pages for publishing readable documentation or test artifacts
 
-### 🎯 Currently Focusing On
+---
 
-- Advanced Playwright automation
-- TypeScript for test automation
-- Scalable automation framework design
-- API automation
-- CI/CD integration
-- Improving automation reliability
+## Currently Building
 
-### 🔗 Connect With Me
+- **Playwright + Python E2E Suite** — Cross-browser web UI automation using `pytest-playwright` with Page Object Model, isolated browser contexts, failure traces, and GitHub Actions CI.
 
-- LinkedIn: https://www.linkedin.com/in/mahamood-ul-haque-802687199
-- GitHub: https://github.com/Mhaque2000
+---
 
+## What I Value in QA
+
+- Fast, deterministic **API + SQL checks** before heavy UI regression
+- Readable test suites that stay calm and maintainable during release weeks
+- Failing loudly with clear logs and traces rather than chasing flaky retries
